@@ -114,6 +114,12 @@ dollar號&#36; ：表示串透﹐串透符應放在执行穿透的因子前﹐�
 
 UTF8編碼﹐表意文字描述字符〔⿰⿱⿲⿳⿴⿵⿶⿷⿸⿹⿺⿻〕﹐正則表達式﹐可變字體 variable font 。
 
+Unicode 18.0 正式標準編碼（區塊名稱為 Seal，碼位 U+3D000–U+3FC3F）
+
+https://www.unicode.org/Public/18.0.0/ucd/SealSources.txt
+
+「開元小篆 Kaiyuan Small Seal Font」：https://github.com/frankslin/kaiyuan-small-seal-font
+
 # 版權說明：
 
 本文適用於創意共享 CC4.0 協議﹐僅保留署名權。

@@ -112,6 +112,7 @@ class Glyph {
 
 		let oo = [];	for(let o of s) oo.push(o);  //不能使用 s.split('')  //例：s = '㗰𠳝'; 分解單字出錯
 		//let oo = Array.from(s);
+		//let oo = [...s];  //ES6 語法？
 
 		const op = '?~!@#$%^&*_-<234';
 		const opbrackets = '{[()]}?~!@#$%^&*_-<234';
